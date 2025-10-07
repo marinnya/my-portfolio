@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Марина Неуймина</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <a href="#" class="logo">
+        <img src="/icons/NSolutions.png" alt="NSolutions Logo" />
+      </a>
+
+      <div class="menu">
+        <a href="#" id="aboutMeLink">Обо мне</a>
+        <a href="#" id="skillsLink" data-scroll-to="700">Что я умею?</a>
+      </div>
+
+      <button id="contactBtn" class="btn">Связаться</button>
+
+      <!-- Модальное окно -->
+      <div id="modal" class="modal modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+          <button id="modalClose" class="close-button" aria-label="Закрыть модальное окно">
+            <span class="close-icon"></span>
+          </button>
+          <h2 id="modalTitle" style="color:#4824ff; font-size:40px;">Контакты</h2>
+          <p style="font-size:22px;">
+            Вы можете связаться со мной в 
+            <a href="https://t.me/marinnya" target="_blank" rel="noreferrer" style="color:#4824ff; text-decoration:underline; cursor:pointer;">
+              Telegram
+            </a>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="welcome-block">
+      <div class="first-block">
+        <h1>Марина <span class="title">Неуймина</span></h1>
+        <ol class="gurantees-points">
+          <li class="point">
+            <h3><span style="color:#4824ff;">Студентка </span>4 курса ЮУрГУ по специальности "Программная инженерия"</h3>
+          </li>
+          <li class="point">
+            <h3><span style="color:#4824ff;">Репетитор </span>по информатике</h3>
+          </li>
+          <li class="point">
+            <h3>Начинающий <span style="color:#4824ff;">веб-разработчик</span></h3>
+          </li>
+        </ol>
+
+        <h2>
+          Имею опыт написания курсовой работы по теме «Разработка веб-приложения для записи на косметические услуги» на фреймворке Django и создания веб-сайта с использованием React, Node.js (Express). Сейчас пишу диплом (веб-приложение на React+Django).
+        </h2>
+      </div>
+
+      <div class="main-image-box">
+        <img src="./images/2.jpg" draggable="false" alt="Main" />
+      </div>
+    </div>
+
+    <div class="service-block">
+      <h1>МОИ НАВЫКИ</h1>
+      <div class="skills-list" id="skillsList"></div>
+    </div>
+
+    <div class="footer">©2025, Марина Неуймина</div>
+
+    <button id="btnUp" class="btn-up hidden"></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
